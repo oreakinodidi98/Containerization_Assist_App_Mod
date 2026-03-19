@@ -1,0 +1,47 @@
+# Exclude build outputs and IDE files to reduce build context
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Exclude Git and version control
+.git/
+.gitignore
+.gitattributes
+
+# Exclude IDE and editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# Exclude documentation and non-essential files
+README.md
+*.md
+LICENSE.txt
+
+# Exclude test and development files
+src/test/
+test-output.txt
+*.log
+
+# Exclude Kubernetes and CI/CD files  
+k8s/
+.github/
+docker-compose.yml
+
+# Exclude Gradle files (using Maven for build)
+gradle/
+gradlew
+gradlew.bat
+build.gradle
+settings.gradle
+
+# Exclude dependency and cache directories
+.mvn/wrapper/*.jar
+node_modules/
